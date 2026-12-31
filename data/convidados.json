@@ -32,7 +32,8 @@
   {"id":"anderson","responsavel":"Anderson","pessoas":[{"id":"titular","nome":"Anderson"},{"id":"a1","nome":"Joyce"}]},
   {"id":"italo","responsavel":"Ítalo","pessoas":[{"id":"titular","nome":"Ítalo"},{"id":"a1","nome":"Karine"},{"id":"a2","nome":"Isabela"},{"id":"a3","nome":"Giovana"},{"id":"a4","nome":"Kaique"}]},
   {"id":"taiany","responsavel":"Taiany","pessoas":[{"id":"titular","nome":"Taiany"}]},
-  {"id":"rodrigo-2","responsavel":"Rodrigo Melgaço ","pessoas":[{"id":"titular","nome":"Rodrigo","id":"a1","nome":"Rebeca}]},
+
+  {"id":"rodrigo-2","responsavel":"Rodrigo Melgaço","pessoas":[{"id":"titular","nome":"Rodrigo","id":"a1","nome":"Rebeca"}]},
   {"id":"rebeca","responsavel":"Rebeca","pessoas":[{"id":"titular","nome":"Rebeca"},{"id":"a1","nome":"Jefferson"},{"id":"a2","nome":"Samuel"},{"id":"a3","nome":"Laura"}]},
   {"id":"lidiane","responsavel":"Lidiane","pessoas":[{"id":"titular","nome":"Lidiane"},{"id":"a1","nome":"Kauane"},{"id":"a2","nome":"Esposo"}]},
   {"id":"maia-clara","responsavel":"Maia Clara","pessoas":[{"id":"titular","nome":"Maia Clara"}]},
